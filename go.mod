@@ -1,8 +1,6 @@
 module github.com/ViktorEdman/gssc-go
 
-go 1.23
-
-toolchain go1.23.5
+go 1.25.0
 
 require github.com/mattn/go-sqlite3 v1.14.24
 
@@ -34,7 +32,7 @@ require (
 	github.com/muesli/termenv v0.15.2 // indirect
 	github.com/rivo/uniseg v0.4.7 // indirect
 	golang.org/x/oauth2 v0.26.0 // indirect
-	golang.org/x/sync v0.11.0 // indirect
+	golang.org/x/sync v0.21.0 // indirect
 	golang.org/x/sys v0.30.0 // indirect
-	golang.org/x/text v0.21.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 )
